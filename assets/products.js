@@ -12,4 +12,4 @@
  * Não publique links fictícios nem preços não verificados.
  */
 window.PRODUTOS = [];
-window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia', 'Beleza e Cuidados', 'Pets', 'Organização', 'Outros'];
+window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];

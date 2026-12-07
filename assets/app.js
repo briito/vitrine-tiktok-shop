@@ -31,6 +31,18 @@
       body.append(cta);card.append(visual,body);grid.append(card);
     });
   }
-  categorias.forEach(cat=>{const btn=criar('button','filter',cat);btn.type='button';btn.setAttribute('aria-pressed',String(cat===atual));btn.addEventListener('click',()=>{atual=cat;filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));render();});filters.append(btn);});
+  const categoryIcons = {"Todos": "<rect x=\"3\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"3\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"7\" height=\"7\" rx=\"1\"/>", "Casa e Cozinha": "<path d=\"m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z\"/><path d=\"M9 21v-7h6v7\"/>", "Tecnologia": "<rect x=\"4\" y=\"3\" width=\"16\" height=\"13\" rx=\"2\"/><path d=\"m4 16-2 4h20l-2-4\"/>", "Beleza e Cuidados": "<path d=\"m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3zM19 2v4m-2-2h4\"/>", "Pets": "<ellipse cx=\"5\" cy=\"9\" rx=\"2\" ry=\"3\"/><ellipse cx=\"10\" cy=\"5\" rx=\"2\" ry=\"3\"/><ellipse cx=\"15\" cy=\"5\" rx=\"2\" ry=\"3\"/><ellipse cx=\"20\" cy=\"9\" rx=\"2\" ry=\"3\"/><path d=\"M12 12c-3 0-7 4-7 7 0 4 5 1 7 1s7 3 7-1c0-3-4-7-7-7z\"/>", "Celular e Acessórios": "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\"/><path d=\"M11 18h2\"/>", "Ferramentas": "<path d=\"M14.5 6.5a5 5 0 0 0-6-4L11 5l-1 4-4 1-3-3a5 5 0 0 0 6 7l8 8a2 2 0 0 0 3-3l-8-8a5 5 0 0 0 2.5-4.5z\"/>"};
+  function categoryButton(cat) {
+    const btn=criar('button','filter');
+    if (categoryIcons[cat]) {
+      const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+      Object.entries({class:'filter-icon',viewBox:'0 0 24 24',fill:'none',stroke:'currentColor','stroke-width':'1.8','stroke-linecap':'round','stroke-linejoin':'round','aria-hidden':'true',focusable:'false'}).forEach(([key,value])=>svg.setAttribute(key,value));
+      svg.innerHTML=categoryIcons[cat];
+      btn.append(svg);
+    }
+    btn.append(criar('span','filter-label',cat));
+    return btn;
+  }
+  categorias.forEach(cat=>{const btn=categoryButton(cat);btn.type='button';btn.setAttribute('aria-pressed',String(cat===atual));btn.addEventListener('click',()=>{atual=cat;filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));render();});filters.append(btn);});
   render();
 })();

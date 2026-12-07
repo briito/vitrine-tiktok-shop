@@ -45,3 +45,12 @@ h1 .marketplace-title-icon {
 
 /* Ícones de presente e lupa no painel ilustrativo da vitrine. */
 .art-card .art-icon{width:46px;height:46px;display:block;flex-shrink:0;color:inherit}
+
+/* Grade responsiva de categorias — mesma dimensão e ícones em todas as vitrines. */
+.filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.filter{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-width:0;height:56px;padding:6px 12px;border-radius:50px;line-height:1.25;text-align:center;box-sizing:border-box}
+.filter:first-child{grid-column:1/-1}
+.filter-icon{width:20px;height:20px;flex:0 0 20px}
+.filter-label{min-width:0;overflow-wrap:normal}
+.filter:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:620px){.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.filter{padding:6px 8px;gap:5px}.filter-icon{width:18px;height:18px;flex-basis:18px}}
