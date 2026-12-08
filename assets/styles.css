@@ -54,3 +54,56 @@ h1 .marketplace-title-icon {
 .filter-label{min-width:0;overflow-wrap:normal}
 .filter:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:620px){.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.filter{padding:6px 8px;gap:5px}.filter-icon{width:18px;height:18px;flex-basis:18px}}
+
+/* Cores de TESTE do marketplace (2026-12-07): botão "Ver oferta" e categoria
+   selecionada usam a cor do marketplace; o texto usa a cor de contraste. */
+:root{--marketplace-accent:#fe2c55;--marketplace-accent-text:#fff}
+.hero-link{background:var(--marketplace-accent);color:var(--marketplace-accent-text);box-shadow:0 8px 24px #fe2c5533}
+.hero-link:hover{background:#ff5470;color:var(--marketplace-accent-text);filter:none}
+.art-circle{background:var(--marketplace-accent);color:var(--marketplace-accent-text);box-shadow:30px 35px 0 #262632}
+.art-card{color:var(--marketplace-accent)}
+.filter[aria-pressed="true"]{background:var(--marketplace-accent);color:var(--marketplace-accent-text);border-color:var(--marketplace-accent)}
+.filter:hover{border-color:var(--marketplace-accent)}
+.filter[aria-pressed="true"]:hover{color:var(--marketplace-accent-text)}
+.hero-link:hover,.back:hover{border-color:var(--marketplace-accent)}
+
+/* Botões de categoria no padrão Shopee: palavra branca, ícone verde-limão
+   quando não selecionado; cor do marketplace quando selecionado. */
+.filter{color:#fff}
+.filter .filter-icon{color:var(--neon-yellow)}
+.filter[aria-pressed="true"]{color:var(--marketplace-accent-text)}
+.filter[aria-pressed="true"] .filter-icon{color:var(--marketplace-accent-text)}
+.filter:hover{color:#fff}
+
+/* Botão "Ver oferta": cor do marketplace, texto e seta na cor de contraste,
+   seta branca grossa em SVG, texto 15px. */
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;background:var(--marketplace-accent);color:var(--marketplace-accent-text);font-size:15px}
+.cta:hover{background:#ff5470;filter:none}
+.cta .cta-arrow{color:var(--marketplace-accent-text);display:inline-flex;line-height:1;transform:translateY(-1px)}
+.cta .cta-arrow svg{width:22px;height:22px;display:block}
+.card-body .cta{margin-top:auto}
+.cta.disabled{background:#4a4a55}
+
+/* No celular, 1 card por linha, ocupando toda a largura. */
+@media(max-width:620px){
+  .grid{grid-template-columns:1fr;gap:18px}
+  .card-body{padding:16px}
+  .card-name{font-size:15px;min-height:0}
+  .cta{padding:14px;font-size:15px}
+}
+
+/* Carrossel de imagens do card: setas laterais e bolinhas. */
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid #ffffff33;background:#00000066;color:#fff;font-size:22px;font-weight:700;line-height:1;display:grid;place-items:center;cursor:pointer;z-index:2;padding:0 0 2px}
+.car-btn.prev{left:10px}
+.car-btn.next{right:10px}
+.car-btn:hover{background:var(--marketplace-accent);color:var(--marketplace-accent-text)}
+.car-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px;z-index:2}
+.car-dot{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:#ffffff80;cursor:pointer}
+.car-dot[aria-pressed="true"]{background:var(--neon-yellow);width:22px;border-radius:5px}
+.car-btn:focus-visible,.car-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+/* Arrastar/deslizar o carrossel com o dedo (celular) ou o mouse (computador). */
+.card-visual{touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
+.card-visual.dragging{cursor:grabbing}
+.card-visual img{pointer-events:none}
+.card-visual:not(.dragging) img{transition:transform .2s ease}
