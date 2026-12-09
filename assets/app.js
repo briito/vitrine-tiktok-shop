@@ -13,7 +13,7 @@
   function seguro(url) { try {const u=new URL(url);return u.protocol==='https:' ? u.href : null;} catch {return null;} }
   function render() {
     grid.replaceChildren();
-    const lista=produtos.filter(p=>atual==='Todos'||p.categoria===atual);
+    const lista=produtos.filter(p=>atual==='Todos'||p.categoria===atual).slice().reverse(); // mais recentes primeiro: o ultimo produto cadastrado aparece no topo
     count.textContent=`${lista.length} ${lista.length===1?'produto':'produtos'}`;
     empty.hidden=lista.length!==0;
     if(lista.length===0) { empty.querySelector('h3').textContent=produtos.length ? 'Nenhum produto nesta categoria ainda' : 'Novidades a caminho!'; empty.querySelector('p').textContent=produtos.length ? 'Experimente outra categoria para continuar explorando.' : 'Estamos preparando nossa seleção de achadinhos. Volte em breve para descobrir os produtos.'; }
