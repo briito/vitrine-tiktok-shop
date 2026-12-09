@@ -11,9 +11,21 @@
   const brl = new Intl.NumberFormat('pt-BR', {style:'currency', currency:'BRL'});
   function criar(tag, cls, texto) { const el=document.createElement(tag); if(cls) el.className=cls; if(texto !== undefined) el.textContent=texto; return el; }
   function seguro(url) { try {const u=new URL(url);return u.protocol==='https:' ? u.href : null;} catch {return null;} }
+  function misturarTodos(lista){
+    // "Todos" misturado: cada rodada pega o produto mais recente de cada categoria,
+    // depois o segundo de cada, e assim por diante; a ordem das categorias muda a
+    // cada carregamento, entao nenhuma categoria domina o topo.
+    const porCategoria={}; const ordem=[];
+    lista.forEach(p=>{ if(!porCategoria[p.categoria]){porCategoria[p.categoria]=[];ordem.push(p.categoria);} porCategoria[p.categoria].push(p); });
+    for(let i=ordem.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=ordem[i];ordem[i]=ordem[j];ordem[j]=t;}
+    const resultado=[]; let rodada=0;
+    for(;;){ let sobrou=false; for(const cat of ordem){ const item=porCategoria[cat][rodada]; if(item){resultado.push(item);sobrou=true;} } if(!sobrou) break; rodada++; }
+    return resultado;
+  }
   function render() {
     grid.replaceChildren();
-    const lista=produtos.filter(p=>atual==='Todos'||p.categoria===atual).slice().reverse(); // mais recentes primeiro: o ultimo produto cadastrado aparece no topo
+    const filtrados=produtos.filter(p=>atual==='Todos'||p.categoria===atual).slice().reverse(); // mais recentes primeiro: o ultimo produto cadastrado aparece no topo
+    const lista=atual==='Todos'?misturarTodos(filtrados):filtrados; // em "Todos" as categorias se misturam; dentro de cada categoria continua o mais recente primeiro
     count.textContent=`${lista.length} ${lista.length===1?'produto':'produtos'}`;
     empty.hidden=lista.length!==0;
     if(lista.length===0) { empty.querySelector('h3').textContent=produtos.length ? 'Nenhum produto nesta categoria ainda' : 'Novidades a caminho!'; empty.querySelector('p').textContent=produtos.length ? 'Experimente outra categoria para continuar explorando.' : 'Estamos preparando nossa seleção de achadinhos. Volte em breve para descobrir os produtos.'; }
