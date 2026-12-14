@@ -86,6 +86,81 @@ window.PRODUTOS = [
       'https://www.omercadaodasmiudezas.com.br/api/storage/objects/uploads/6cde9672-2912-424e-b0b0-935693526eb4'
     ],
     link: 'https://vt.tiktok.com/ZS9aRqpMKm8Bq-j4lcR/'
+  },
+  {
+    id: 'produto-006',
+    nome: 'Cabo Veicular para Starlink Mini 12–24V',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://m.media-amazon.com/images/I/61Z9PrRI3dL._AC_SL3840_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/61Z9PrRI3dL._AC_SL3840_.jpg',
+      'https://m.media-amazon.com/images/I/71mZFFAL9uL.jpg',
+      'https://m.media-amazon.com/images/I/71aZUlYcLLL._AC_SL1200_.jpg',
+      'https://m.media-amazon.com/images/I/61b55LAUEjL.jpg',
+      'https://www.picclickimg.com/mukAAeSwbCppxmpH/Starlink-Mini-Cable-3-in-1-Car-Adapter-with-Digital.webp',
+      'https://m.media-amazon.com/images/I/51iMVSHU2FL._AC_SY355_.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbN65Dcr6-nexxV/'
+  },
+  {
+    id: 'produto-007',
+    nome: 'Monitor Gamer PCFort H238F 165Hz 24 Polegadas',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://images.kabum.com.br/produtos/fotos/sync_mirakl/451575/xlarge/Monitor-Gamer-PCFort-H238F-165hz-24-Led-Full-Hd-Freesync-Hdmi-Display-Port-VESA_1763151830.jpg',
+    imagens: [
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/451575/xlarge/Monitor-Gamer-PCFort-H238F-165hz-24-Led-Full-Hd-Freesync-Hdmi-Display-Port-VESA_1763151830.jpg',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/451575/Monitor-Gamer-Pcfort-H238f165-23-8-Polegadas-Led-Full-Hd-165hz-Freesync-HDMI-Display-Port-Vesa_1680527947_gg.jpg',
+      'https://images.kabum.com.br/produtos/fotos/365027/monitor-gamer-concordia-pcfort-23-8-led-full-hd-165hz-1ms-hdmi-displayport-freesync-preto-e-prata-h238f165_1658264244_gg.jpg',
+      'https://images.kabum.com.br/produtos/fotos/365027/monitor-gamer-concordia-pcfort-23-8-led-full-hd-165hz-1ms-hdmi-displayport-freesync-preto-e-prata-h238f165_1658264243_gg.jpg',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/451575/xlarge/Monitor-Gamer-PCFort-H238F-165hz-24-Led-Full-Hd-Freesync-Hdmi-Display-Port-VESA_1786625972.jpg',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/451575/xlarge/Monitor-Gamer-PCFort-H238F-165hz-24-Led-Full-Hd-Freesync-Hdmi-Display-Port-VESA_1793823515.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbjgggvWV-7RP7r/'
+  },
+  {
+    id: 'produto-008',
+    nome: 'Computador All In One Intel i7 16GB Touch 21,5 Polegadas',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075800/large/Computador-All-In-One-21-5-Touch-Intel-Core-i7-16GB-RAM-128GB-SSD-500GB-HD-Grasep-D-AI25T_1791468818.png',
+    imagens: [
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075800/large/Computador-All-In-One-21-5-Touch-Intel-Core-i7-16GB-RAM-128GB-SSD-500GB-HD-Grasep-D-AI25T_1791468818.png',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075800/xlarge/Computador-All-In-One-21-5-Touch-Intel-Core-i7-16GB-RAM-128GB-SSD-500GB-HD-Grasep-D-AI25T_1791468821.png',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075800/xlarge/Computador-All-In-One-21-5-Touch-Intel-Core-i7-16GB-RAM-128GB-SSD-500GB-HD-Grasep-D-AI25T_1791468823.png',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075762/xlarge/Computador-All-in-one-Maximus-21-5-128GB-500gb-Hdd-Branco-Grasep-D-aio4_1790191752.png',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075762/xlarge/Computador-All-in-one-Maximus-21-5-128GB-500gb-Hdd-Branco-Grasep-D-aio4_1790191751.png',
+      'https://images.kabum.com.br/produtos/fotos/sync_mirakl/1075762/xlarge/Computador-All-in-one-Maximus-21-5-128GB-500gb-Hdd-Branco-Grasep-D-aio4_1790191748.png'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbSVdkLKm-MTAkq/'
+  },
+  {
+    id: 'produto-009',
+    nome: 'Lente Zoom Universal para Celular com Clipe',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://lhesh.mx/256395-thickbox_default/lente-clip-para-celular-id-50696-mayoreo.jpg',
+    imagens: [
+      'https://lhesh.mx/256395-thickbox_default/lente-clip-para-celular-id-50696-mayoreo.jpg',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rdw0-lxcy3qc139ihfb',
+      'https://cf.shopee.vn/file/76b10775b518003b2fb70008c602949a',
+      'https://c1.neweggimages.com/ProductImage/C70MD2606220EWLPL9D.jpg',
+      'https://i.pinimg.com/originals/b0/aa/27/b0aa27e1036215965856920db58849af.jpg',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98q-lmn7wtk8k5rr48'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbDNWa84K-t0cKI/'
+  },
+  {
+    id: 'produto-010',
+    nome: 'Luz de Leitura LED Recarregável USB com Clipe',
+    categoria: 'Tecnologia e Eletrônicos',
+    imagem: 'https://www.worten.pt/i/118f39acec3d856bd8a8eaf8fc541728a52dfd28',
+    imagens: [
+      'https://www.worten.pt/i/118f39acec3d856bd8a8eaf8fc541728a52dfd28',
+      'https://www.worten.pt/i/f81666ee37358f63981a0cc9e01833db5888f7f6',
+      'https://img.joomcdn.net/81e9d2bc12e4a57c75a446e0589ca008cc70bd1c_1024_1024.jpeg',
+      'https://i5.walmartimages.com/seo/Clip-on-LED-Reading-Light-Portable-Book-Light-for-Reading-in-Bed-Rechargeable-and-Long-Lasting-Adjustable-Small-Desk-Lamp-for-Night-Lights_78c9018e-eaed-43bc-aca1-d5ff192d627a.b9aef21c7a7b22c34715855cf57043cf.jpeg',
+      'https://img.joomcdn.net/75def30de842eb21b4daf960a6924eb22935166d_original.jpeg',
+      'https://cdn.manomano.com/pim-media/images/medium/8b27851faf6be87949a5ab5e0c8834e745a4a78b.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRban6pvwQ-k7Tnv/'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
