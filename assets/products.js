@@ -385,7 +385,81 @@ window.PRODUTOS = [
       'https://http2.mlstatic.com/D_Q_NP_2X_637522-MLA99502265756_112025-V.jpeg'
     ],
     link: 'https://vt.tiktok.com/ZS9aRp82MU7a8-RVZGW/'
+  },
+  {
+    id: 'produto-026',
+    nome: 'Capinha Personalizada com Nome para iPhone Cristal Transparente',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://m.media-amazon.com/images/I/81722IeYjQL._SL1500_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/81722IeYjQL._SL1500_.jpg',
+      'https://ae04.alicdn.com/kf/Sf7cb34181c96482687bf82196a1ad3d2Q.jpg',
+      'https://i.ebayimg.com/images/g/Y20AAOSwtLdnGzSV/s-l600.webp',
+      'https://nutcaseshop.com/cdn/shop/files/NC-UVZPT-IP13-0007e.jpg?v=1705264173&width=550',
+      'https://giftyet.co.uk/cdn/shop/products/2.3copy.jpg?v=1673876893&width=2000',
+      'https://i.etsystatic.com/53699986/r/il/0b282d/7876446457/il_800x800.7876446457_292x.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRpryVFW2M-V2qG8/'
+  },
+  {
+    id: 'produto-027',
+    nome: 'Caixa de Som Bluetooth Soundbar com 4 Alto-Falantes',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://m.media-amazon.com/images/I/71THLO-36fL._AC_SL1500_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/71THLO-36fL._AC_SL1500_.jpg',
+      'https://cdn11.bigcommerce.com/s-ftsflnse4o/images/stencil/608x608/products/3000715/12150066/D_880466-CBT75020951400_032024-O__73196.1736157625.jpg?c=1',
+      'https://down-ph.img.susercontent.com/file/ph-11134207-81zte-mj5g9aluayo46d@resize_w423_nl.webp',
+      'https://images.nexusapp.co/assets/a2/60/17/464901865.jpg',
+      'https://m.media-amazon.com/images/I/515x2dKnM8L.jpg',
+      'https://ae01.alicdn.com/kf/HTB1.54vcL1H3KVjSZFBq6zSMXXaF.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRpSWa1qNj-RjCkK/'
+  },
+  {
+    id: 'produto-028',
+    nome: 'Suporte Dobrável para Celular e Tablet',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://m.media-amazon.com/images/I/516icutp92L._AC_SL1000_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/516icutp92L._AC_SL1000_.jpg',
+      'https://dcduh12ikx9w9.cloudfront.net/img/p/2/3/3/2/5/9/233259-medium_default.jpg',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-m0ttamq2wmn442',
+      'https://cdn11.bigcommerce.com/s-ftsflnse4o/images/stencil/590x590/products/3092679/12525252/D_705849-MLB69477049952_052023-O__53830.1736532835.jpg?c=1',
+      'https://m.media-amazon.com/images/I/41j0MDB+VYS.jpg',
+      'https://ae04.alicdn.com/kf/S72214fbc71684560ac1517cb6a75a340N.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRpumyaSLw-GyMIb/'
+  },
+  {
+    id: 'produto-029',
+    nome: 'Organizador Magnético de Cabos para Mesa',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://m.media-amazon.com/images/I/6184rCWmGWL._AC_SL1500_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/6184rCWmGWL._AC_SL1500_.jpg',
+      'https://cdn.lovin.co/wp-content/uploads/2025/05/13155011/71o06D9QGVL._AC_SL1500_-700x675.jpg',
+      'https://img.staticdj.com/837a0ee030cc19cfa62deeab86994742_650x.jpeg',
+      'https://m.media-amazon.com/images/I/71dUer1Mu+L._AC_SL1500_.jpg',
+      'https://m.media-amazon.com/images/I/712YZMqO6NL.jpg',
+      'https://media.falabella.com/sodimacCO/3039889/w=1036,h=832,f=webp,fit=contain,q=85'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRpVtnuH1y-xoVem/'
+  },
+  {
+    id: 'produto-030',
+    nome: 'Suporte de Celular para Carro 360 Graus Giratório',
+    categoria: 'Celular e Acessórios',
+    imagem: 'https://down-br.img.susercontent.com/file/sg-11134201-825aj-mg8cu77aboqx87_tn.webp',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/sg-11134201-825aj-mg8cu77aboqx87_tn.webp',
+      'https://down-br.img.susercontent.com/file/sg-11134201-22120-0dlvt1m1dplv19',
+      'https://ae01.alicdn.com/kf/S7b7b88d549564358a9bdaba570811049k.jpg',
+      'https://dollardays.imgix.net/images/l109/022124021616839.jpeg',
+      'https://photos.enjoei.com.br/suporte-de-celular-carro-360-giratorio-universal-multifuncional-ventilacao-ar-condicionado-veicular-141668414/828xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8yMjk1Mjk5My85YzAxNmQ2MDdjMDFmYTkxMDVhYWEwNjVhNjVlNDAzNC5qcGc',
+      'https://product-hub-prd.madeiramadeira.com.br/527399010/images/f9882b8d-43db-45bf-9b02-b24f1a842d6bc0e8e7cc109b454267ac607389.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRpn94jNRx-gbT3h/'
   }
-
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
