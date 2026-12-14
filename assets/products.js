@@ -311,6 +311,81 @@ window.PRODUTOS = [
       'https://www.worten.pt/i/78c5afcb80336559c07e0ecd7933264014b8548d'
     ],
     link: 'https://vt.tiktok.com/ZS9aRgHWJH8xE-6o2RW/'
+  },
+  {
+    id: 'produto-021',
+    nome: 'Kit 30 Fitas Isolantes Pretas Antichama 5 Metros',
+    categoria: 'Ferramentas',
+    imagem: 'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lj1habddli5x95',
+    imagens: [
+      'https://down-br.img.susercontent.com/file/br-11134207-7qukw-lj1habddli5x95',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7qve9-lgjv9jx2sbqs9a_tn',
+      'https://distribuidoranewlar.com.br/wp-content/uploads/sankhya/imagem_13349.jpg',
+      'https://cdn.leroymerlin.com.br/products/fita_isolante_antichamas_5m_preta_radial_10_unidades_1567731904_75b1_original.jpg',
+      'https://www.creativeprodutos.com.br/storage/reval-covers/16354.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_850327-MLB77650471016_072024-W.webp'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgpvUUwxG-k4v76/'
+  },
+  {
+    id: 'produto-022',
+    nome: 'Soprador Turbo Sem Fio RAIJIN Alta Potência',
+    categoria: 'Ferramentas',
+    imagem: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/b420a3e705fa41788df50b5eeebfec02~tplv-aphluv4xwc-resize-webp_800_800-wNFzMV0OoKnc2MFlEtJvndv7vNzDoA.webp',
+    imagens: [
+      'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/b420a3e705fa41788df50b5eeebfec02~tplv-aphluv4xwc-resize-webp_800_800-wNFzMV0OoKnc2MFlEtJvndv7vNzDoA.webp',
+      'https://http2.mlstatic.com/D_Q_NP_2X_747843-MLB116428368416_092026-B.jpeg',
+      'https://files.nuvorafy.com/user-images/2d91f2b0-fa89-4fe9-9209-d687b5b219c8/1785713442413-jc5k8bxbjx.webp',
+      'https://http2.mlstatic.com/D_NQ_NP_677650-MLA119217027255_102026-B.webp',
+      'https://www.revoria.com.br/cdn/shop/files/Captura_de_tela_2026-10-06_152120.png?v=1791313470&width=2000'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgWf5Ke7P-x2gPY/'
+  },
+  {
+    id: 'produto-023',
+    nome: 'Compressor de Ar Portátil Sem Fio Digital',
+    categoria: 'Ferramentas',
+    imagem: 'https://onlinecomprafacil.com/wp-content/uploads/2026/04/w1500h1500fitcover-14-1200x1200.webp',
+    imagens: [
+      'https://onlinecomprafacil.com/wp-content/uploads/2026/04/w1500h1500fitcover-14-1200x1200.webp',
+      'https://www.worten.pt/i/9d2dd446194ec83245aff5aade385a335efc25b5',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7ra1d-mbie3h3g7czxa3',
+      'https://http2.mlstatic.com/D_Q_NP_2X_690113-MLB110003401181_042026-V.jpeg',
+      'https://product-hub-prd.madeiramadeira.com.br/588056027/images/091af9d5-3b2f-46e4-8ef6-2fc7d894a773portatildigitalinteligente.jpg',
+      'https://http2.mlstatic.com/D_NQ_NP_925950-MLB80783859352_112024-O.webp'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgENxs1Rt-C4Jvh/'
+  },
+  {
+    id: 'produto-024',
+    nome: 'Imã de Pesca Magnética 60mm até 130kg com Corda 10 Metros',
+    categoria: 'Ferramentas',
+    imagem: 'https://www.c7drop.com.br/_next/image?url=https%3A%2F%2Fwfd7n2enlsvgxasp.public.blob.vercel-storage.com%2Fprodutos-imagens%2F8eafa80b41-3-26.jpg&w=3840&q=75',
+    imagens: [
+      'https://www.c7drop.com.br/_next/image?url=https%3A%2F%2Fwfd7n2enlsvgxasp.public.blob.vercel-storage.com%2Fprodutos-imagens%2F8eafa80b41-3-26.jpg&w=3840&q=75',
+      'https://de.cnsupermagnet.com/storage/uploads/images/202601/27/1769502106_3oPqsFYqSR.webp',
+      'https://miniraknareoutlet.com/modeqaf/product_images/magnetfiske__kg_magnet_re_SKUKvBbHYF4Rb_0.webp',
+      'https://www.c7drop.com.br/_next/image?url=https%3A%2F%2Farquivos.c7drop.com.br%2Fprodutos-imagens%2Fb83f5a1eee-7-26.jpg&w=828&q=75',
+      'https://img.drz.lazcdn.com/g/kf/S5133ec6f6d0e4e83bc6c63e44c424f30J.jpg_2200x2200q80.jpg_.webp',
+      'https://www.sportsmansoutdoorsuperstore.com/prodimages/171642-DEFAULT-m.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgwxDrLTY-TMGJt/'
+  },
+  {
+    id: 'produto-025',
+    nome: 'Lavadora de Alta Pressão Vonder Lav 1300 Compacta',
+    categoria: 'Ferramentas',
+    imagem: 'https://lojas2001.agilecdn.com.br/673093-1.png',
+    imagens: [
+      'https://lojas2001.agilecdn.com.br/673093-1.png',
+      'https://lojas2001.agilecdn.com.br/673093-4.png',
+      'https://lojas2001.agilecdn.com.br/673093-2.png',
+      'https://cdn.sistemawbuy.com.br/arquivos/f8ebcd384dbb0ce9854c67a88cab0ec2/produtos/66cc7d2d63640/11248_4341f7fc-adbf-4017-86a9-0f446d1ca069-66cc7d42772c4.jpeg',
+      'https://lojas2001.agilecdn.com.br/673093-3.png',
+      'https://http2.mlstatic.com/D_Q_NP_2X_637522-MLA99502265756_112025-V.jpeg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRp82MU7a8-RVZGW/'
   }
+
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
