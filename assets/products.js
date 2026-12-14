@@ -161,6 +161,81 @@ window.PRODUTOS = [
       'https://cdn.manomano.com/pim-media/images/medium/8b27851faf6be87949a5ab5e0c8834e745a4a78b.jpg'
     ],
     link: 'https://vt.tiktok.com/ZS9aRban6pvwQ-k7Tnv/'
+  },
+  {
+    id: 'produto-011',
+    nome: 'Kit Pincéis de Maquiagem com Esponjas Faciais',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://th-test-11.slatic.net/p/6c913ec153123eea43a47cbda0841a4f.jpg',
+    imagens: [
+      'https://th-test-11.slatic.net/p/6c913ec153123eea43a47cbda0841a4f.jpg',
+      'https://img.ltwebstatic.com/images3_pi/2021/07/28/1627442344e8cff7f2e82c483cac8f5f0300fe01ff_thumbnail_750x999.webp',
+      'https://down-br.img.susercontent.com/file/sg-11134301-7rcer-lt1vcdnj3j4na4_tn.webp',
+      'https://ae04.alicdn.com/kf/S0292116a7f9948608d98ca27cb1adcc3s.jpg',
+      'https://ae01.alicdn.com/kf/HTB1dodPbzzuK1RjSspeq6ziHVXaz.jpg',
+      'https://ae-pic-a1.aliexpress-media.com/kf/Scf326ca5b2c6456d9820a2048a47b2996.jpeg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbVfBKk58-4ABf1/'
+  },
+  {
+    id: 'produto-012',
+    nome: 'Clareador para Axila e Virilha Clear Beauty',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://garimpoachados.vercel.app/assets/produtos/clareador-de-axilas-e-virilhas-creme-clareador-partes-intima.webp',
+    imagens: [
+      'https://garimpoachados.vercel.app/assets/produtos/clareador-de-axilas-e-virilhas-creme-clareador-partes-intima.webp',
+      'https://down-br.img.susercontent.com/file/br-11134103-820mf-mmyzbk6x1zpe15@resize_w400_nl',
+      'https://belezaura.com/cdn/shop/files/7.webp?v=1781874258&width=400',
+      'https://down-br.img.susercontent.com/file/br-11134207-23020-c93ryn0hdtnvb2_tn',
+      'https://moveza.co/cdn/shop/files/Gemini_Generated_Image_lr76wlr76wlr76wl_540x.jpg?v=1794939897',
+      'https://cdn.awsli.com.br/800x800/1798/1798357/produto/201804470/compre3-bbbnew-fws33jvx4u.png'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbgFt4f92-FNDH7/'
+  },
+  {
+    id: 'produto-013',
+    nome: "Kit Shampoo e Condicionador Elseve Collagen Lifter",
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://img.ltwebstatic.com/v4/j/spmp/2026/02/09/c2/17705809221c19af0069cb087df3fab00d1e603adc_thumbnail_750x999.webp',
+    imagens: [
+      'https://img.ltwebstatic.com/v4/j/spmp/2026/02/09/c2/17705809221c19af0069cb087df3fab00d1e603adc_thumbnail_750x999.webp',
+      'https://photos.enjoei.com.br/kit-elseve-collagen-lifter-shampoo-200-ml-e-condicionador-200-ml-140204748/800x800/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8zODI0MzY0OC8yYzg3MDNiMDU1MzJhOTBiOTMzOTJkMTdhOWJmNThjMy5qcGc',
+      'https://goiasatacado.agilecdn.com.br/50296_1.jpg?v=378-2541234050',
+      'https://cadandistribuicao.agilecdn.com.br/46303.png?v=12-2714749667',
+      'https://product-data.raiadrogasil.io/images/19596274.webp',
+      'https://marketup-cdn.s3-us-west-2.amazonaws.com/files/3607493/products/01f56b5a-66cf-4882-90a7-50d246ef6ca6.Jpeg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbWcVbe9v-6VSkk/'
+  },
+  {
+    id: 'produto-014',
+    nome: 'Maleta Luxo de Maquiagem Completa',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://www.bobpink.com.br/uploads/images/33sz5cpuy2cfe781k5foadwz5x2a/w_1600/WhatsApp-Image-2026-06-15-at-11.39.00.jpeg',
+    imagens: [
+      'https://www.bobpink.com.br/uploads/images/33sz5cpuy2cfe781k5foadwz5x2a/w_1600/WhatsApp-Image-2026-06-15-at-11.39.00.jpeg',
+      'https://imgs.extra.com.br/1582241494/1xg.jpg',
+      'https://m.media-amazon.com/images/I/61af55hWECL.SS700.jpg',
+      'https://consultaprodutos.com.br/assets/produtos-ml/7908340309087.webp',
+      'https://photos.enjoei.com.br/public/1200x1200/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy85MTI5NjkvMDVhMDBjMmY0MDM3MDkxZjdjYjA2ZWEzMDQ3Y2M4YzYuanBn',
+      'https://resources.claroshop.com/medios-plazavip/mkt/619c255d09412_ncb-018-perfiljpg.jpg?scale=270&qlty=65'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbWjqwHu5-R6z7l/'
+  },
+  {
+    id: 'produto-015',
+    nome: 'Kit 5 Escovas de Cabelo com Touca de Cetim',
+    categoria: 'Beleza e Cuidados',
+    imagem: 'https://welltools.com.br/cdn/shop/files/D_NQ_NP_2X_980643-MLB110747940174_052026-F-kit-5-escovas-cabelo-escova-polvo-magica-raquete-vazada-touc_700x.webp?v=1787869506',
+    imagens: [
+      'https://welltools.com.br/cdn/shop/files/D_NQ_NP_2X_980643-MLB110747940174_052026-F-kit-5-escovas-cabelo-escova-polvo-magica-raquete-vazada-touc_700x.webp?v=1787869506',
+      'https://m.media-amazon.com/images/I/612oMMgi8+L._SS520_.jpg',
+      'https://welltools.com.br/cdn/shop/files/D_NQ_NP_2X_666886-MLB111706924427_052026-F-kit-5-escovas-cabelo-escova-polvo-magica-raquete-vazada-touc_991x.webp?v=1787869541',
+      'https://down-br.img.susercontent.com/file/0699ee5e61d820c7f9257a1b563df684',
+      'https://photos.enjoei.com.br/escova-polvo-preta-e-touca-de-cetim-dupla-face-preta-e-rosa-claro-123076010/1200xN/czM6Ly9waG90b3MuZW5qb2VpLmNvbS5ici9wcm9kdWN0cy8yNjY1MTQ0Mi9iNzFmNzhjMDQ3NDA3NTg3NjYxOTc0MjFhNWJhOWNlMS5qcGc',
+      'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lompufk4v9jn0a'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRbcnHDJs5-M4OnZ/'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
