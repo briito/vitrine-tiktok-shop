@@ -236,6 +236,81 @@ window.PRODUTOS = [
       'https://down-br.img.susercontent.com/file/br-11134207-7r98o-lompufk4v9jn0a'
     ],
     link: 'https://vt.tiktok.com/ZS9aRbcnHDJs5-M4OnZ/'
+  },
+  {
+    id: 'produto-016',
+    nome: 'Grama Pet para Gatos High Grass com Vaso',
+    categoria: 'Pets',
+    imagem: 'https://eljardindelolin.com/cdn/shop/files/D_821487-MLA113226747101_062026-B.webp?v=1786324908&width=3840',
+    imagens: [
+      'https://eljardindelolin.com/cdn/shop/files/D_821487-MLA113226747101_062026-B.webp?v=1786324908&width=3840',
+      'https://m.media-amazon.com/images/I/61mHoNAkkuL.jpg',
+      'https://sementescaicara.com.br/wp-content/uploads/2025/02/Grama-Felix.jpg',
+      'https://n11scdn.akamaized.net/a1/1000_1426/04/52/63/25/IMG-1529421288119696929.jpg',
+      'https://petcobd.com/wp-content/uploads/2022/01/TaoTaoPets-Cat-Grass-Kit.jpg',
+      'https://archzine.net/wp-content/uploads/2024/06/Katze-frisst-Katzengras.webp'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgYrCYs81-E7NuQ/'
+  },
+  {
+    id: 'produto-017',
+    nome: 'Gaiola Grande para Papagaio com Rodinhas e Kit de Brinquedos',
+    categoria: 'Pets',
+    imagem: 'https://m.media-amazon.com/images/I/810ivhglfrL.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/810ivhglfrL.jpg',
+      'https://down-br.img.susercontent.com/file/br-11134207-820lm-mtowjfr2gjcxfe',
+      'https://images-na.ssl-images-amazon.com/images/I/71qUIsmUyeS.jpg',
+      'https://down-sg.img.susercontent.com/file/sg-11134207-23030-byitanay1sovc2',
+      'https://m.media-amazon.com/images/I/61NNVLjVh8L.SS700.jpg',
+      'https://m.media-amazon.com/images/I/919wNiP5FdL._AC_SY355_.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgFd7WtVX-bkIgh/'
+  },
+  {
+    id: 'produto-018',
+    nome: 'Chocadeira Automática 36 a 42 Ovos com Ovoscópio',
+    categoria: 'Pets',
+    imagem: 'https://down-vn.img.susercontent.com/file/sg-11134253-7reqp-m91q8qnjhuav49',
+    imagens: [
+      'https://down-vn.img.susercontent.com/file/sg-11134253-7reqp-m91q8qnjhuav49',
+      'https://www.chileincubadoras.cl/wp-content/uploads/2023/01/Mini-incubadora-de-huevos-YSS-36.jpg',
+      'https://cdn.shopify.com/s/files/1/0631/7735/9494/files/C13B22A9-7EF1-4979-934F-B6278FE975D0_a0fb7630-cf27-4a55-9814-b87cdf4e9802.jpg?v=1755602016',
+      'https://urutienda-base.nyc3.cdn.digitaloceanspaces.com/stores/549-incubandouycom/media/2026/08/product-e8f6328cc39e88bf4918af8fc3580f2e.jpg',
+      'https://media.falabella.com/falabellaCL/151056104_03/w=1200,h=1200,fit=cover',
+      'https://www.agroavicola.cl/wp-content/uploads/2022/10/Mini-incubadora-de-huevos-YSS-362.jpg.webp'
+    ],
+    link: 'https://www.tiktok.com/view/product/1737929263620130183?crm_scenario=cGRwX2NyZWF0b3JfNzcwODE1MzkxMDQ0NzMyNjIwOQ%3D%3D&crm_type=share&encode_params=MIIBUwQMXB3H_T5UaPhOEhuoBIIBL9Z8QP1RviK1PwwY8xxbIZodbN8qrM368hg4YRuI2gwBmMeYP_S8ru8QkKyY53-kze6-1ttp3k1iABrok9IllxlaVc4xFMA2okFI77WwkE-LiooG2obEvL21NZ3rO2V0OMccIPwSqGOjFl3cny2OTey-Ir_AJF-ef8_31pOwCw24Yxwj6AKlzcLnDXSQmzysFRhchVG8vN1H1owpiaAvT87zUnYbC2bXA5elMmPBoPeubAAAVLI1w2Hl1TG-QldgRijMdkVxD-jhb9J-zjP9oWogAtHMEu5IuQbDBAjtvOKm_ZmIDCoF3drmsvbJ4vju-r5f1bFqEpYhzXH388wV5voB1X6_rDV9b0yXKK8Fy8-e1xRpWHz4wOxbRR9eF1ERwThhKy6pnAc0DzTs7Kx4EgQQ5x-uZKV18n9X9W-lLnvLCg%3D%3D&og_info=%7B%22title%22%3A%22Chocadeira%2B36%2B%C3%81%2B42%2BOvos%2BAutom%C3%A1tica%2B%2B%2BKit%2Bautom%C3%A1tica%2Bde%2B%C3%A1gua%2Be%2BOvosc%C3%B3pio%22%2C%22image%22%3A%22https%3A%2F%2Fp16-oec-sg.ibyteimg.com%2Ftos-alisg-i-aphluv4xwc-sg%2Faa193258551f49c484eeadad4ece317e~tplv-aphluv4xwc-resize-jpeg%3A800%3A800.jpeg%3Fdr%3D15584%26t%3D555f072d%26ps%3D933b5bde%26shp%3D2408c917%26shcp%3D32ce9e9e%26idc%3Dmy%26from%3D604555543%22%7D&scene=pdp&trackParams=%7B%22enter_from_info%22%3A%22product_share_outside%22%2C%22source_page_type%22%3A%22product_share%22%2C%22enable_shop_tab_popup%22%3A1%7D&u_code=f6gl357klccj11&timestamp=1797217243&chain_key=%7B%22t%22%3A1%2C%22k%22%3A%22000000000000000007718989265669572360%22%2C%22sc%22%3A%22copy%22%7D&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7718231482351421192&share_link_id=f35d6e8f-e8be-49db-95d0-cd5609a839f5&share_app_id=1233&ugbiz_name=UNKNOWN&ug_btm=b0813%2Cb0813&user_id=7708153910447326209&sec_user_id=MS4wLjABAAAAMhIgQPKtCnj1_EvTw3P_oaM02SOvkOQtcZPDSiZj0gAr1OrTfYLZEC2S7HmjixOH&social_share_type=4&share_enter_from=pdp'
+  },
+  {
+    id: 'produto-019',
+    nome: 'Luva Escova Removedora de Pelos para Cães e Gatos',
+    categoria: 'Pets',
+    imagem: 'https://product-hub-prd.madeiramadeira.com.br/285688486/images/9ebb9688-0570-4364-845d-9380c123c11banoMagneticaWesternPet1135.jpg',
+    imagens: [
+      'https://product-hub-prd.madeiramadeira.com.br/285688486/images/9ebb9688-0570-4364-845d-9380c123c11banoMagneticaWesternPet1135.jpg',
+      'https://sistema.envionacional.com.br/storage/produtos_imagens/ENV_1393/ENV_1393_1.jpg',
+      'https://www.produtosmagicos.com.br/cdn/shop/files/Sd957009447b748a8a090c49edcf20743h_800x.webp?v=1736864854',
+      'https://carrefourbr.vtexassets.com/arquivos/ids/123813759/9e60a69fdb3b45e385c00bcfb7e47f02.jpg?v=638253185764200000',
+      'https://www.mewyoo.com/cdn/shop/files/pet-silicone-grooming-glove.png?v=1750804991&width=800',
+      'https://kliknikupi.rs/wp-content/uploads/2025/03/EC0524-2-1-600x600.jpg'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRg5ntbb7C-utuCo/'
+  },
+  {
+    id: 'produto-020',
+    nome: 'Transportadora Dobrável para Gatos e Cães Pequenos e Médios',
+    categoria: 'Pets',
+    imagem: 'https://m.media-amazon.com/images/I/91-Nv+QN39L._AC_SL1500_.jpg',
+    imagens: [
+      'https://m.media-amazon.com/images/I/91-Nv+QN39L._AC_SL1500_.jpg',
+      'https://down-br.img.susercontent.com/file/sg-11134201-7rccs-ltteiyb6kgqad5',
+      'https://img.joomcdn.net/454af17bf5581d3eea39e867f3600cf01c908834_original.jpeg',
+      'https://enliy.shop/cdn/shop/files/6540842b-3038-48ee-b168-327f00fadf1a.png?v=1787326338&width=1200',
+      'https://salt.tikicdn.com/ts/product/30/32/35/d521dce34d0384f1763179a5250ac44d.jpg',
+      'https://www.worten.pt/i/78c5afcb80336559c07e0ecd7933264014b8548d'
+    ],
+    link: 'https://vt.tiktok.com/ZS9aRgHWJH8xE-6o2RW/'
   }
 ];
 window.CATEGORIAS = ['Todos', 'Casa e Cozinha', 'Tecnologia e Eletrônicos', 'Beleza e Cuidados', 'Pets', 'Celular e Acessórios', 'Ferramentas'];
